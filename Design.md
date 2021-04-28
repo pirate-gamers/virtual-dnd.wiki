@@ -60,3 +60,7 @@ Develop a ‘character tracking’ system where users can level upgrades, track 
 ### UI Flow
 
 > TODO: add diagram
+
+### Concept Art
+
+> TODO: add image
